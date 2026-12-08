@@ -50,7 +50,7 @@ You can immediately paste these prompts into **Flux**, **Midjourney**, **Nano Ba
                    ▼
        ┌────────────────────────┐
        │  Composition Selection │ ──► Interactive menu: Choose Packshots, 
-       │   (Registry Dispatch)  │      Model 3/4s, Zara Editorials, or Hoodie Pack
+       │   (Registry Dispatch)  │      Model 3/4s, Zara Editorials, or Lifestyle
        └───────────┬────────────┘
                    │
                    ▼
@@ -104,14 +104,9 @@ For elevated brand campaigns, the skill includes specialized Zara-style high-fas
 * **`zara_full_studio_prompt` & `zara_full_beach_prompt`**: Head-to-toe full-body editorial with an auto-styled tonal monochrome companion outfit and accessories.
 * **`zara_logo_studio_prompt` & `zara_logo_beach_prompt`**: Tight macro chest detail isolating the brand mark and placket texture (only generated if a logo is present).
 
-### ⚡ Conditional "Hoodie Pack"
-When a hoodie or hooded sweatshirt is detected, the skill automatically unlocks a 6-composition specialized pack:
-- `hoodie_front_model`: Three-quarter model shot with hood down
-- `hoodie_front_detail_model`: Chest detail with hands gripping hood opening in natural lookbook gesture
-- `hoodie_back_model`: Dominant back-print model shot
-- `hoodie_front_flat`: Squared flat-lay with hood and kangaroo pocket
-- `hoodie_back_detail_flat`: Macro close-up on full back graphic
-- `hoodie_front_detail_flat`: Upper chest close-up with inner neck label
+### ✨ Cinematic & Lifestyle Styles
+- **`floating_prompt`**: The garment floats in mid-air at a slight 3/4 turn, billowing as if caught mid-motion. A warm golden rim light glows through its edges against a taupe studio gradient with a soft floor shadow. Product-only: no hands, mannequin or hanger.
+- **`held_up_prompt`**: A person holds the garment up at arm's length so it covers their face, shot from a low angle in a summer meadow at golden hour. Blue sky, out-of-focus grass in the foreground, 35mm film grain. Only the hands and lower body are visible.
 
 ---
 
@@ -174,7 +169,7 @@ Simply attach an image of your clothing item or product and run:
 
 Or naturally in prompt:
 ```text
-I want packshot prompts for this uploaded hoodie. Give me ghost mannequin, flat-lay, and Zara model shots.
+I want packshot prompts for this uploaded tee. Give me ghost mannequin, floating, and held-up meadow shots.
 ```
 
 The agent will audit the images, present an interactive composition selection menu, and deliver the final JSON prompt suite.

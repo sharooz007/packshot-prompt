@@ -40,7 +40,8 @@ With a single product image, you get consistent prompts across:
 - Streetwear Folded Presentation
 - 3/4 Front & Rear Model Views
 - Zara Editorial Suite (Front, Tight Beauty Crop, Full-Body Monochrome, Macro Chest Logo)
-- Specialized 6-comp Hoodie Pack 🧥
+- Floating Cinematic Packshot (mid-air, warm golden backlight) ✨
+- Held-Up Meadow Lifestyle (golden hour, 35mm film grain) 🌾
 
 ### Tweet 5 (Model Compatibility)
 Paste the generated JSON prompts directly into:
@@ -110,7 +111,8 @@ I created **Packshot-Prompt**—an open-source agent skill for Google Antigravit
    - Streetwear folded presentation
    - 3/4 Front-side & Rear-side fashion model
    - Zara Editorial Collection (Front, Face beauty crop, Full-body monochrome, Macro chest logo)
-   - Specialized 6-angle Hoodie pack (when a hoodie is detected)
+   - Floating cinematic studio packshot (garment suspended mid-air, warm golden backlight)
+   - Held-up meadow lifestyle shot (garment held up over the face, golden hour, 35mm film look)
 4. **Calibrated Lighting Tails:** Automatically appends 5600K diffused daylight specs and 4K fiber-level texture constraints.
 
 All outputs are formatted as clean JSON ready to feed into Flux or Midjourney.
